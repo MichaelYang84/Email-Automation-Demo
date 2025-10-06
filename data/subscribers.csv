@@ -1,0 +1,3 @@
+Email,FirstName,DiscountCode,CTAUrl,ExpiryDate
+alice@example.com,Alice,SAVE10,https://example.com/offer,2025-12-31
+bob@example.com,Bob,WELCOME15,https://example.com/offer,2025-12-31

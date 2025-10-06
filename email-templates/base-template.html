@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+  <body style="font-family: Arial, sans-serif;">
+    <h2>Hello %%=v(@FirstName)=%%,</h2>
+    <p>We noticed you recently viewed our new plan. Here’s a special offer just for you!</p>
+    <p><strong>%%=v(@DiscountCode)=%%</strong> - valid until %%=v(@ExpiryDate)=%%.</p>
+    <p>
+      <a href="%%=RedirectTo(@CTAUrl)=%%" 
+         style="background-color:#0070C9;color:white;padding:10px 20px;text-decoration:none;">
+         Redeem Offer
+      </a>
+    </p>
+    <p>Thank you,<br/>The Marketing Team</p>
+  </body>
+</html>
